@@ -59,7 +59,7 @@ export async function POST(req: NextRequest) {
 
       // Send email to customer
       await resend.emails.send({
-        from: "onboarding@resend.dev",
+        from: "Freemoji <no-reply@thefreemoji.com>",
         to: customerEmail,
         subject: "✅ Potwierdzenie zamówienia - Freemoji",
         html: `
@@ -92,8 +92,8 @@ export async function POST(req: NextRequest) {
       const paymentStatusColor = session.payment_status === 'paid' ? '#10b981' : '#ef4444';
       
       await resend.emails.send({
-        from: "onboarding@resend.dev",
-        to: process.env.ADMIN_EMAIL || "admin@freemoji.com",
+        from: "Freemoji <no-reply@thefreemoji.com>",
+        to: process.env.ADMIN_EMAIL || "hello@thefreemoji.com",
         subject: `🛒 Nowe zamówienie od ${customerEmail}`,
         html: `
           <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">

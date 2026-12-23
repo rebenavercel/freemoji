@@ -17,9 +17,9 @@ export async function POST(req: NextRequest) {
     }
 
     // Send email to admin
-    await resend.emails.send({
-      from: "onboarding@resend.dev",
-      to: process.env.ADMIN_EMAIL || "admin@freemoji.com",
+    const { error: adminError } = await resend.emails.send({
+      from: "Freemoji <no-reply@thefreemoji.com>",
+      to: process.env.ADMIN_EMAIL || "hello@thefreemoji.com",
       subject: `📬 Nowa wiadomość z formularza kontaktowego: ${subject}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;">
@@ -61,10 +61,14 @@ export async function POST(req: NextRequest) {
       `,
       replyTo: email,
     });
+    if (adminError) {
+      console.error("Contact form send error:", adminError);
+      return NextResponse.json({ error: "Wystąpił błąd podczas wysyłania wiadomości" }, { status: 500 });
+    }
 
     // Send confirmation to customer
     await resend.emails.send({
-      from: "onboarding@resend.dev",
+      from: "Freemoji <no-reply@thefreemoji.com>",
       to: email,
       subject: "✅ Otrzymaliśmy Twoją wiadomość - Freemoji",
       html: `
