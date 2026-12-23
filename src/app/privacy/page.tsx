@@ -43,7 +43,7 @@ function PrivacyContentPL() {
 
       <p>2. Administratorem danych osobowych jest JAKUB SZLOSEK - FREEMOJI PROSTA SPÓŁKA AKCYJNA, ul. Złotnicka 28/---, 54-029 Wrocław, wpisana do rejestru przedsiębiorców KRS pod numerem 0001126579, NIP 6351872421 (dalej: "Administrator").</p>
 
-      <p>3. Kontakt z Administratorem w sprawach związanych z ochroną danych osobowych jest możliwy pod adresem e-mail: hello@rebenagesta.com oraz telefonicznie: +48 654 456 546.</p>
+      <p>3. Kontakt z Administratorem w sprawach związanych z ochroną danych osobowych jest możliwy pod adresem e-mail: hello@thefreemoji.com oraz telefonicznie: +48 508 500 590.</p>
 
       <p>4. Administrator przetwarza dane osobowe zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (RODO) oraz właściwymi przepisami prawa polskiego.</p>
 
@@ -183,7 +183,7 @@ function PrivacyContentPL() {
 
       <h2 className="font-display text-2xl font-700 text-gray-900 mt-12 mb-4">§16. Kontakt i skargi</h2>
 
-      <p>1. Wszelkie pytania, wnioski lub żądania dotyczące przetwarzania danych osobowych można zgłaszać na adres e-mail: hello@rebenagesta.com.</p>
+      <p>1. Wszelkie pytania, wnioski lub żądania dotyczące przetwarzania danych osobowych można zgłaszać na adres e-mail: hello@thefreemoji.com.</p>
 
       <p>2. Administrator rozpatruje zgłoszenia bez zbędnej zwłoki, nie później niż w terminach przewidzianych przepisami RODO.</p>
 
@@ -223,7 +223,7 @@ function PrivacyContentEN() {
 
       <p>2. The data controller is JAKUB SZLOSEK - FREEMOJI PROSTA SPÓŁKA AKCYJNA, ul. Złotnicka 28/---, 54-029 Wrocław, Poland, registered in the entrepreneurs register under KRS number 0001126579, Tax ID (NIP) 6351872421 (the "Controller").</p>
 
-      <p>3. The Controller can be contacted regarding personal data protection matters at: hello@rebenagesta.com or by phone: +48 654 456 546.</p>
+      <p>3. The Controller can be contacted regarding personal data protection matters at: hello@thefreemoji.com or by phone: +48 508 500 590.</p>
 
       <p>4. The Controller processes personal data in accordance with Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 (GDPR) and applicable provisions of Polish law.</p>
 
@@ -363,7 +363,7 @@ function PrivacyContentEN() {
 
       <h2 className="font-display text-2xl font-700 text-gray-900 mt-12 mb-4">§16. Contact and Complaints</h2>
 
-      <p>1. Any questions, requests, or demands regarding the processing of personal data may be submitted to: hello@rebenagesta.com.</p>
+      <p>1. Any questions, requests, or demands regarding the processing of personal data may be submitted to: hello@thefreemoji.com.</p>
 
       <p>2. The Controller handles such requests without undue delay, no later than within the time limits provided by GDPR.</p>
 
